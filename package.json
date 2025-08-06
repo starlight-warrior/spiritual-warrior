@@ -10,7 +10,7 @@
     "preview": "vite preview",
     "deploy": "gh-pages -d dist"
   },
-  "homepage": "https://<your-username>.github.io/starlight-warrior/",
+  "homepage": "https://starlight-warrior.github.io/spiritual-warrior/",
   "dependencies": {
     "@reduxjs/toolkit": "^2.2.0",
     "bootstrap": "^5.3.7",

@@ -8,6 +8,6 @@ import react from '@vitejs/plugin-react'
 // ============================================================
 
 export default defineConfig({
-  base: '/starlight-warrior/', // <-- CHANGE THIS!
+  base: '/spiritual-warrior/', // <-- CHANGE THIS!
   plugins: [react()],
 })
